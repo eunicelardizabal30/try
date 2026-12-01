@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796099408771",
+      "title": "Christmas Songs Medley",
+      "singer": "Gateway",
+      "originalKey": "C",
+      "language": "Tagalog",
+      "youtube": "",
+      "spotify": "",
+      "lyrics": "The First Noel\n\nVerse 1\n\nThe First Noel the angel did say Was to certain poor shepherds in fields as they lay In fields where they lay keeping their sheep On a cold winter's night that was so deep\n\nChorus\n\nNoel, Noel, Noel, Noel Born is the King of Israel\nVerse 2\nThey looked up and saw a star Shining in the east beyond them far And to the earth it gave great light And so it continued both day and night\n\nChorus\n\nNoel, Noel, Noel, Noel Born is the King of Israel\n\nVerse 3\n\nAnd by the light of that same star Three wise men came from country far To seek for a King was their intent And to follow the star wherever it went\n\nChorus\n\nNoel, Noel,\n\n\nJoy to the World\n\nVerse 1\n\nJoy to the world, the Lord is come! Let earth receive her King; Let every heart prepare Him room, And heaven and nature sing, And heaven and nature sing, And heaven, and heaven, and nature sing.\n\nVerse 2\n\nJoy to the earth, the Savior reigns! Let men their songs employ; While fields and floods, rocks, hills and plains Repeat the sounding joy, Repeat the sounding joy, Repeat, repeat the sounding joy.\n\nVerse 3\n\nNo more let sins and sorrows grow, Nor thorns infest the ground; He comes to make His blessings flow Far as the curse is found, Far as the curse is found, Far as, far as the curse is found.\n\nVerse 4\n\nHe rules the world with truth and grace, And makes the nations prove The glories of His righteousness, And wonders of His love, And wonders of His love, And wonders, wonders of His love.\n\nO Come All Ye Faithful\n\nVerse 1\n\nO come, all ye faithful, Joyful and triumphant! O come ye, O come ye to Bethlehem; Come and behold Him, Born the King of angels;\nChorus\nO come, let us adore Him, O come, let us adore Him, O come, let us adore Him, Christ the Lord!\n\nVerse 2\n\nSing, choirs of angels, Sing in exultation, Sing, all ye citizens of heaven above! Glory to God, Glory in the highest;\nChorus\nO come, let us adore Him, O come, let us adore Him, O come, let us adore Him, Christ the Lord!\n\nVerse 3\n\nYea, Lord, we greet Thee, Born this happy morning; Jesus, to Thee be all glory given; Word of the Father, Now in flesh appearing;\n\nChorus\n\nO come, let us adore Him, O come, let us adore Him, O come, let us adore Him, Christ the Lord!\n\nWe’ll sing Your praise forever\nWe’ll sing Your praise forever\nWe’ll sing Your praise forever, Christ the Lord"
+    },
+    {
       "id": "s_1794497128249",
       "title": "Napakabuti mo",
       "singer": "",
@@ -1511,5 +1521,5 @@
     }
   ],
   "lineups": [],
-  "updatedAt": "2026-11-26T03:29:46.400Z"
+  "updatedAt": "2026-12-01T04:30:15.040Z"
 }

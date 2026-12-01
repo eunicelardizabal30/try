@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796099840410",
+      "title": "Hark the Herald",
+      "singer": "Charity Gayle",
+      "originalKey": "C",
+      "language": "English",
+      "youtube": "https://www.youtube.com/watch?v=8v4Ei8aZ-oU&list=RD8v4Ei8aZ-oU&start_radio=1",
+      "spotify": "",
+      "lyrics": "VERSE 1\nHark the herald angels sing, \n“Glory to the newborn King” \nPeace on earth and mercy mild,\nGod and sinners reconciled\n\nJoyful all ye nations rise, \nJoin the triumph of the skies\nWith angelic hosts proclaim, \n“Christ is born in Bethlehem” \n\nHark the herald angels sing\nGlory to the newborn King\n\nCHORUS\nGloria, in excelsis Deo\nGloria, in excelsis Deo\n\nVERSE 2\nHail the Heaven born Prince of Peace \nHail the Son of righteousness\nLight and life to all He brings,\nRisen with healing in His wings\nMild He lays His glory by, \n\nBorn that man no more may die\nBorn to raise the sons of Earth,\nBorn to give them second birth\n\nHark the herald angels sing\nGlory to the newborn King\n\nCHORUS\nGloria, in excelsis Deo\nGloria, in excelsis Deo\nIn excelsis Deo\nGloria, in excelsis Deo\nGloria, in excelsis Deo\nIn excelsis Deo\nGloria, in excelsis Deo\nIn excelsis Deo\nIn excelsis Deo"
+    },
+    {
       "id": "s_1796099693345",
       "title": "Joy To The World (Unspeakable Joy)",
       "singer": "Chris Tomlin",
@@ -1542,5 +1552,5 @@
     }
   ],
   "lineups": [],
-  "updatedAt": "2026-12-01T04:34:58.064Z"
+  "updatedAt": "2026-12-01T04:37:21.799Z"
 }

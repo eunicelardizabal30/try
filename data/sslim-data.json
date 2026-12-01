@@ -916,10 +916,11 @@
       "singer": "",
       "originalKey": "C",
       "tempo": "",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/watch?v=FeoZU_jmFqQ&list=RDFeoZU_jmFqQ&start_radio=1",
       "spotify": "",
       "lyrics": "[Chorus]\n               G        C/G         G\nThen sings my soul, my Savior God, to Thee\n  Em             Am        D         G\nHow great Thou art! How great Thou art!\n               G       C/G             G\nThen sings my soul, my Savior God, to Thee\n  Em             Am7     D      C      G\nHow great Thou art! How great Thou art!",
-      "createdAt": "2026-11-09"
+      "createdAt": "2026-11-09",
+      "language": "English"
     },
     {
       "id": "s_1794239715021",
@@ -1521,5 +1522,5 @@
     }
   ],
   "lineups": [],
-  "updatedAt": "2026-12-01T04:31:01.637Z"
+  "updatedAt": "2026-12-01T04:31:28.985Z"
 }

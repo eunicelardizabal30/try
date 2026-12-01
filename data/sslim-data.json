@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796099594266",
+      "title": "Sing Sing Sing",
+      "singer": "Chris Tomlin",
+      "originalKey": "C",
+      "language": "English",
+      "youtube": "https://www.youtube.com/watch?v=rE6_qpC_Zfw&list=RDrE6_qpC_Zfw&start_radio=1",
+      "spotify": "",
+      "lyrics": "[Intro]\n \nE\n \n \n[Chorus]\n \nE\nSing, sing, sing\n \nAnd make music with the heavens\n        C#m7\nWe will sing, sing, sing\n \nGrateful that you hear us\n        B\nWhen we shout your praise\n     A                 E\nLift high the name of Jesus\n \n \n[Verse 1]\n \nE\nWhat's not to love about you\n \nHeaven and earth adore you\nC#m7\nKings and kingdoms bow down\n \nSon of God\n             B\nYou are the One\n             A\nYou are the One\n \n \n[Verse 2]\n \nE\nYou are the love that frees us\n \nYou are the light that leads us\nC#m7\nLike a fire burning\n \nSon of God\n             B\nYou are the One\n             A\nYou are the One\n              C#m7  B\nWe're living for\n \n \n[Chorus]\n \nE\nSing, sing, sing\n \nAnd make music with the heavens\n        C#m7\nWe will sing, sing, sing\n \nGrateful that you hear us\n        B\nWhen we shout your praise\n     A                 E\nLift high the name of Jesus\n \n \n[Verse 3]\n \nE\nWhat's not to love about you\n \nHeaven and earth adore you\n\nC#m7\nKings and kingdoms bow down\n \nSon of God\n             B\nYou are the One\n             A\nYou are the One\n              C#m7  B\nWe're living for\n \n \n[Chorus]\n \nE\nSing, sing, sing\n \nAnd make music with the heavens\n        C#m7\nWe will sing, sing, sing\n \nGrateful that you hear us\n        B\nWhen we shout your praise\n     A                 E\nLift high the name of Jesus\n \n \n(Instrumental)\n \n \n[Chorus]\n \nE\nSing, sing, sing\n \nAnd make music with the heavens\n\nC#m7\nSing, sing, sing\n \nGrateful that you hear us\n   B\nWe shout your praise\n     A\nLift high the name\n \nE\nSing, sing, sing\n \nAnd make music with the heavens\n        C#m7\nWe will sing, sing, sing\n \nGrateful that you hear us\n   B\nWe shout your praise\n     A                 E\nLift high the name of Jesus\n \nE"
+    },
+    {
       "id": "s_1796099408771",
       "title": "Christmas Songs Medley",
       "singer": "Gateway",
@@ -1522,5 +1532,5 @@
     }
   ],
   "lineups": [],
-  "updatedAt": "2026-12-01T04:31:28.985Z"
+  "updatedAt": "2026-12-01T04:33:16.358Z"
 }

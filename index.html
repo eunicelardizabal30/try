@@ -560,6 +560,10 @@ Exit
 </div>
 <div class="space-y-2 sm:space-y-3 pt-1">
 <label class="text-xs font-bold text-white uppercase tracking-wider">Select Songs for Lineup</label>
+<div class="relative">
+<i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400"></i>
+<input type="search" id="lineup-song-search" oninput="renderLineupSongSelection()" placeholder="Search song title, artist, or lyrics..." class="w-full pl-9 pr-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-white/40">
+</div>
 <div id="lineup-songs-checkboxes" class="max-h-40 sm:max-h-48 overflow-y-auto space-y-1.5 p-2 rounded-xl bg-slate-950 border border-slate-800"></div>
 <div class="mt-2 sm:mt-3 rounded-xl bg-slate-950/70 border border-slate-800 p-2.5 sm:p-3 space-y-2">
 <div class="flex items-center justify-between gap-2">
@@ -1358,23 +1362,45 @@ function renderHome() {
 function handleGlobalSearch(query) {
     const container = document.getElementById('global-search-results-container');
     const grid = document.getElementById('global-search-grid');
-    if (!query.trim()) { container.classList.add('hidden'); return; }
+    const q = String(query || '').trim().toLowerCase();
+    if (!q) {
+        container.classList.add('hidden');
+        grid.innerHTML = '';
+        return;
+    }
     container.classList.remove('hidden');
-    const matches = songs.filter(s => s.title.toLowerCase().includes(query.toLowerCase()) || s.singer.toLowerCase().includes(query.toLowerCase()));
-    document.getElementById('global-search-count').innerText = `Search Results (${matches.length})`;
-    grid.innerHTML = matches.map(s => `
-    <div onclick="alertSongLyrics('${s.id}')" class="p-3.5 sm:p-4 rounded-2xl bg-slate-900 border border-slate-800 hover:border-slate-600 cursor-pointer flex justify-between items-center gap-2 min-w-0">
-    <div class="min-w-0 flex-1"><h4 class="font-bold text-white text-sm sm:text-base truncate">${s.title}</h4><p class="text-xs text-slate-300 truncate">${s.singer} • Key: <span class="text-white font-bold">${s.originalKey}</span></p></div>
-    <span class="text-xs px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-800 text-white font-medium border border-slate-700 flex-shrink-0">View</span>
-    </div>`).join('');
+    const matches = songs.filter(s =>
+        [s.title, s.singer, s.lyrics, s.language, s.originalKey]
+            .some(value => String(value || '').toLowerCase().includes(q))
+    );
+    document.getElementById('global-search-count').innerText = `Song Bank Results (${matches.length})`;
+    grid.innerHTML = matches.length ? matches.map(s => `
+      <button type="button" onclick="openSongInBank('${escapeHTML(s.id)}')" class="w-full text-left p-3.5 sm:p-4 rounded-2xl bg-slate-900/95 border border-slate-700 hover:border-slate-300 hover:bg-slate-800 transition flex items-center justify-between gap-3 min-w-0 shadow-lg">
+        <span class="min-w-0 flex-1">
+          <span class="block font-bold text-white text-sm sm:text-base truncate">${escapeHTML(s.title)}</span>
+          <span class="block text-xs text-slate-300 truncate">${escapeHTML(s.singer || 'Unknown Artist')} · Key ${escapeHTML(s.originalKey || '—')}</span>
+          <span class="block text-[10px] text-slate-400 mt-1">${escapeHTML((s.lyrics || '').replace(/\[[^\]]+\]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 105))}${(s.lyrics || '').length > 105 ? '…' : ''}</span>
+        </span>
+        <span class="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-700 text-white text-xs font-bold"><i data-lucide="book-open" class="w-4 h-4"></i> Open song</span>
+      </button>`).join('') : `<div class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 text-center"><p class="text-sm font-bold text-white">No matching songs found</p><p class="text-xs text-slate-400 mt-1">Try another title, artist, or lyric keyword.</p></div>`;
     if (window.lucide) lucide.createIcons();
 }
 
+function openSongInBank(id) {
+    const song = songs.find(item => item.id === id);
+    if (!song) return;
+    switchTab('songs');
+    const search = document.getElementById('song-bank-search');
+    if (search) search.value = song.title;
+    activeLanguageFilter = 'All';
+    expandedSongId = id;
+    renderSongsBank();
+    document.getElementById('tab-songs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
 function alertSongLyrics(id) {
-    const s = songs.find(x => x.id === id);
-    if (s) {
-        alert(`${s.title} (${s.originalKey})\n\n` + s.lyrics.replace(/\[[^\]]+\]/g, ''));
-    }
+    // Backward-compatible helper: open the full song in Song Bank instead of a browser alert.
+    openSongInBank(id);
 }
 
 function setLanguageFilter(lang) {
@@ -1689,8 +1715,13 @@ function renderLineupSongSelection() {
     const container = document.getElementById('lineup-songs-checkboxes');
     if (!container) return;
     const selected = new Set(lineupDraftSongIds);
+    const searchEl = document.getElementById('lineup-song-search');
+    const query = String(searchEl ? searchEl.value : '').trim().toLowerCase();
+    const visibleSongs = songs.filter(s =>
+        !query || [s.title, s.singer, s.lyrics].some(value => String(value || '').toLowerCase().includes(query))
+    );
 
-    const songChoices = songs.map(s => `
+    const songChoices = visibleSongs.map(s => `
         <label class="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-900 border border-slate-800 text-xs cursor-pointer hover:border-slate-600 transition min-w-0">
             <span class="min-w-0 flex-1 truncate"><span class="font-bold text-slate-200 truncate">${escapeHTML(s.title)}</span><span class="text-slate-400 truncate"> (${escapeHTML(s.singer || 'Unknown artist')})</span></span>
             <input type="checkbox" name="lineup-song" value="${escapeHTML(s.id)}" ${selected.has(s.id) ? 'checked' : ''}
@@ -1698,7 +1729,7 @@ function renderLineupSongSelection() {
                 class="rounded bg-slate-950 border-slate-700 text-white focus:ring-white shrink-0">
         </label>`).join('');
 
-    container.innerHTML = songChoices || '<p class="text-xs text-slate-300 p-2">No songs in song bank yet.</p>';
+    container.innerHTML = songChoices || `<p class="text-xs text-slate-300 p-2">${songs.length ? 'No songs match your search.' : 'No songs in song bank yet.'}</p>`;
     renderLineupSelectedOrder();
     if (window.lucide) lucide.createIcons();
 }
@@ -1814,6 +1845,8 @@ function openLineupModal(preselectedSongId = null) {
     document.getElementById('form-lineup-date').value = new Date().toISOString().split('T')[0];
     document.getElementById('form-lineup-leader').value = '';
     document.getElementById('form-lineup-notes').value = '';
+    const lineupSearch = document.getElementById('lineup-song-search');
+    if (lineupSearch) lineupSearch.value = '';
     renderLineupSongSelection();
     document.getElementById('lineup-modal').classList.remove('hidden');
 }
@@ -1830,6 +1863,8 @@ function editLineup(id) {
     document.getElementById('form-lineup-date').value = lineup.date || '';
     document.getElementById('form-lineup-leader').value = lineup.leader || '';
     document.getElementById('form-lineup-notes').value = lineup.notes || '';
+    const lineupSearch = document.getElementById('lineup-song-search');
+    if (lineupSearch) lineupSearch.value = '';
     renderLineupSongSelection();
     document.getElementById('lineup-modal').classList.add('hidden');
     document.getElementById('lineup-modal').classList.remove('hidden');

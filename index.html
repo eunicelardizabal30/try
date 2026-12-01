@@ -422,6 +422,16 @@ Access lyrics, manage real-time chord transpositions, build setlists, and launch
 </div>
 
 <!-- STAGE PRESENTATION FULLSCREEN OVERLAY -->
+<div id="stage-youtube-modal" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/90 backdrop-blur-sm p-3 sm:p-6" onclick="if(event.target===this) closeStageYouTube()">
+  <div class="w-full max-w-4xl bg-slate-900 border border-slate-700 rounded-2xl overflow-hidden shadow-2xl">
+    <div class="flex items-center justify-between gap-3 px-4 py-3 border-b border-slate-700">
+      <div class="flex items-center gap-2 min-w-0 text-white font-bold"><i data-lucide="youtube" class="w-5 h-5 text-red-500"></i><span id="stage-youtube-modal-title" class="truncate">Watch on YouTube</span></div>
+      <button type="button" onclick="closeStageYouTube()" class="p-2 rounded-lg text-slate-300 hover:bg-slate-800 hover:text-white" aria-label="Close video"><i data-lucide="x" class="w-5 h-5"></i></button>
+    </div>
+    <div class="aspect-video bg-black"><iframe id="stage-youtube-iframe" class="w-full h-full" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+</div>
+
 <div id="presentation-modal" class="fixed inset-0 z-50 bg-slate-950 flex flex-col overflow-hidden hidden">
 <div class="flex-none bg-slate-900 border-b border-slate-800 p-2.5 sm:p-4 flex items-center justify-between gap-2 backdrop-blur-2xl">
 <div class="flex items-center space-x-2 min-w-0">
@@ -447,6 +457,9 @@ Exit
 <div class="flex flex-row justify-between items-center gap-2 pb-3 sm:pb-4 border-b border-slate-800 min-w-0">
 <div class="min-w-0">
 <h2 id="stage-song-title" class="text-xl sm:text-4xl font-extrabold text-white truncate">Song Title</h2>
+<button id="stage-song-youtube" type="button" onclick="openStageYouTube()" class="hidden inline-flex items-center gap-1.5 mt-1 text-xs sm:text-sm font-bold text-red-400 hover:text-red-300 transition-colors">
+  <i data-lucide="youtube" class="w-4 h-4"></i><i data-lucide="play-circle" class="w-4 h-4"></i><span>Watch on YouTube</span>
+</button>
 <p id="stage-song-singer" class="text-xs sm:text-sm text-slate-400 font-semibold mt-0.5 sm:mt-1 truncate">Artist</p>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-1.5 bg-slate-900 p-1 sm:p-1.5 rounded-xl sm:rounded-2xl border border-slate-800 shadow-md flex-shrink-0">
@@ -1590,6 +1603,31 @@ function startPresentation(lineupId, songIdx) {
     renderStage();
 }
 
+function openStageYouTube() {
+    const button = document.getElementById('stage-song-youtube');
+    const videoId = button ? button.dataset.videoId : '';
+    if (!videoId) return;
+    const modal = document.getElementById('stage-youtube-modal');
+    const frame = document.getElementById('stage-youtube-iframe');
+    const title = document.getElementById('stage-youtube-modal-title');
+    const songTitle = document.getElementById('stage-song-title');
+    if (title && songTitle) title.textContent = songTitle.textContent;
+    frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0`;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    if (window.lucide) lucide.createIcons();
+}
+
+function closeStageYouTube() {
+    const modal = document.getElementById('stage-youtube-modal');
+    const frame = document.getElementById('stage-youtube-iframe');
+    if (frame) frame.src = '';
+    if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+    }
+}
+
 function renderStage() {
     if (!currentStageLineup) return;
     document.getElementById('stage-lineup-title').innerText = currentStageLineup.title;
@@ -1608,7 +1646,14 @@ function renderStage() {
 
     const semitones = songTranspositions[currentSongId] || 0;
     document.getElementById('stage-song-title').innerText = song.title;
-    document.getElementById('stage-song-singer').innerText = song.singer;
+    const stageYoutubeLink = document.getElementById('stage-song-youtube');
+    const stageYoutubeId = getYouTubeId(song.youtube);
+    if (stageYoutubeLink) {
+        stageYoutubeLink.dataset.videoId = stageYoutubeId || '';
+        if (stageYoutubeId) stageYoutubeLink.classList.remove('hidden');
+        else stageYoutubeLink.classList.add('hidden');
+    }
+    document.getElementById('stage-song-singer').innerText = song.singer || '';
     document.getElementById('stage-song-key').innerText = transposeChord(song.originalKey, semitones);
     document.getElementById('stage-lyrics-box').innerHTML = renderLyricsHTML(song.lyrics, semitones, showStageChords) + renderSongScriptureSuggestions(song);
     const chordButton = document.getElementById('stage-chords-btn');

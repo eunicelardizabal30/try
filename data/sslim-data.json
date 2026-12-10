@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796902503198",
+      "title": "PERFECT LOVE OF JESUS",
+      "singer": "",
+      "originalKey": "D",
+      "language": "English",
+      "youtube": "",
+      "spotify": "",
+      "lyrics": "D             A       G   D\nBetter than I ever considered\n        G      D\nYour forgiveness\n          G             A\nHeals the depths of my being\nD             A         G       D\nThis is where I find acceptance\n      G      D       G   A\nNo exceptions, undeniably free\n\nA   D       A         G     D\nAfter all I've seen, it's so clear to me\n  G                 D\nWithout the love of Jesus\n  G                     A\nI don't know where I would be\nA    D        A          G    D\nOverwhelming grace covers all my days\n    G              D       G A\nThe perfect love of Jesus is everything\n\nD               A          G   D\nI don't have to strive for perfection\n        G     D\nIn Your presence\n       G        A\nI have all that I need\nD                 A          G   D\nYou sit with me in all of my questions\n        G      D         G         A\nAnd You listen, oh, You're patient with me\n\nD           A\nI'm loved, I'm chosen\nG           D\nYour arms are wide open\nG             D\nI could never mess it up\nG             A\nI could never mess it up\n\n"
+    },
+    {
       "id": "s_1796099840410",
       "title": "Hark the Herald",
       "singer": "Charity Gayle",
@@ -1600,5 +1610,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T01:17:11.048Z"
+  "updatedAt": "2026-12-10T11:35:08.921Z"
 }

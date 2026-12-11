@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796999018799",
+      "title": "halinat purihin ang diyos",
+      "singer": "",
+      "originalKey": "C",
+      "language": "Tagalog",
+      "youtube": "https://youtu.be/n-hbII5AB-4?si=qEKWC-3rByAevfrD",
+      "spotify": "",
+      "lyrics": "    D       G          D\nHALINA’T PURIHIN ANG DIOS\n     D              G           D\nPAGPAPALA NIYA SA ‘TIN LUBOS LUBOS\nBm        F#m\nMAKAPANGYARIHAN\n        F#m          Bm\nSIYA SA ATIN NAGMAMAHAL\n     Em      E7        A\nHALINA’T SIYA'Y PASALAMATAN.\n \n    G    A/G  F#m      Bm\nDAKILANG DIOS AT PANGINOON\n    Em   A       D          D – Em – F#m\nMAGHARI KA SA LAHAT NG PANAHON\n      G     A  F#m       Bm\nANG NGALAN MO AY LUWALHATIIN\nEm           A            D\nIKAW LAMANG ANG SASAMBAHIN"
+    },
+    {
       "id": "s_1796998859093",
       "title": " Babad sa Presensya Mo",
       "singer": "",
@@ -1619,5 +1629,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T14:21:24.178Z"
+  "updatedAt": "2026-12-11T14:23:40.307Z"
 }

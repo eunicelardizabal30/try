@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1796998859093",
+      "title": "babad",
+      "singer": "",
+      "originalKey": "G",
+      "language": "Tagalog",
+      "youtube": "https://youtu.be/zX9JrR7wMkY?si=QLZPxohfAOM6w4tx",
+      "spotify": "",
+      "lyrics": "[Intro]\n \nG  Bm  C  D\n \n \n[Verse]\n \n       G           Bm           C     D\nKay sarap-sarap pa rin sa Iyo O Panginoon\n G           Bm       C        D\nAng mga pagpapala Mo ay lubos-lubos\n \n \n[Refrain]\n \n  C               Bm\nMinsan ang aming kaaway\n  C            Bm         Em\nPilit na tinatangay ang damdamin\nC           Bm\nAt sa aming pagpupuri\nAm          C           Dsus D\nAko'y lubos na nag tagumpay\n \n \n[Chorus]\n \n(pause)\nAng kailangan lang ay\n  G        Bm\nBabad sa presensya Mo\n  C          Dsus D\nBabad sa Iyong salita\n  G          Bm\nBabad ang sikreto ko\n     C           D\nKung bakit ako masaya\n  G         Bm\nBabad sa presensya Mo\n  C              Dsus D\nBabad sa Iyong salita\nG        Bm\nTulad ng isang usa\nAm             D      G  Bm C D\nNa laging uhaw sa Iyo"
+    },
+    {
       "id": "s_1796902503198",
       "title": "PERFECT LOVE OF JESUS",
       "singer": "",
@@ -1609,5 +1619,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T14:18:18.702Z"
+  "updatedAt": "2026-12-11T14:21:01.003Z"
 }

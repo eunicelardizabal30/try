@@ -1,16 +1,6 @@
 {
   "songs": [
     {
-      "id": "s_1796998524263",
-      "title": " Ikaw Ang Diyos, Ikaw Ang Hari",
-      "singer": "",
-      "originalKey": "A",
-      "language": "Tagalog",
-      "youtube": "https://youtu.be/Jb7oQdflMVs?si=21ocNw07kGyxqOFW",
-      "spotify": "",
-      "lyrics": "A          D             A \nNilikha mo ang langit at lupa\n A           D      \nAng lahat ay nalikha\n          E \nDahil sa iyong mga salita\n D              E      C#m         F#m \nNgunit higit ma r'yan ang nasa isip Mo\n Bm        Bm7 \nNang ako ay nalikha\n   G         E \nSa wangis at larawan mo\n\n A      D \nNarito kami ngayon\n A \nSa iyong harapan\n A        D       \nSumasamba nagpupuri\n E \nSa iyong kabanalan\n D             E       C#m   F#m \nLahat nang mga labi ay magsasabi\n Bm  \nIkaw ang Diyos\n Bm7 \nLahat nang tuhod\n G        E \nSa iyo ay luluhod\n\n           E \nIkaw ang Diyos\n          F#m \nIkaw ang Hari\n        Bm       E        A \nPanginoon sa habang panahon\n            E   C# \nIkaw ang Diyos\n         F#m \nIkaw ang Hari\n        Bm     E          A \nMaghari ka magpakailanpaman"
-    },
-    {
       "id": "s_1796902503198",
       "title": "PERFECT LOVE OF JESUS",
       "singer": "",
@@ -1596,7 +1586,9 @@
       "songIds": [
         "s_1796998524263"
       ],
-      "transpositions": {}
+      "transpositions": {
+        "s_1796998524263": -2
+      }
     },
     {
       "id": "l_1796099990726",
@@ -1617,5 +1609,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T14:16:05.161Z"
+  "updatedAt": "2026-12-11T14:17:51.426Z"
 }

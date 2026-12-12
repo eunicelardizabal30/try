@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1797081819467",
+      "title": "todo bigay",
+      "singer": "",
+      "originalKey": "G",
+      "language": "Tagalog",
+      "youtube": "https://youtu.be/8LX2byG6qLA?si=2MBBfcf3ZHWPEjMs",
+      "spotify": "",
+      "lyrics": "[Chorus]\n     G           Bm\nTayo na sa piling nya\n        Em                  C\nSama-samang isigaw ang pangalan ni Hesus\n   G                  Am       D\nLiwanag niya'y nagniningning sa buhay ko. \n    G                  Am       D\nLiwanag niya'y nagniningning sa buhay ko. \nG                Bm\nTodo bigay Ang papuri\nG               Bm\nTodo bigay sama-sama\nG                 Bm\nTodo bigay walang tigil\n   C      D\nTodo bigay."
+    },
+    {
       "id": "s_1796999018799",
       "title": "halinat purihin ang diyos",
       "singer": "",
@@ -1632,5 +1642,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T11:47:27.240Z"
+  "updatedAt": "2026-12-12T13:23:41.291Z"
 }

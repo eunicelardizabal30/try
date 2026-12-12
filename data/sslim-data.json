@@ -1,6 +1,16 @@
 {
   "songs": [
     {
+      "id": "s_1797081985709",
+      "title": "kasama natin ang diyos",
+      "singer": "",
+      "originalKey": "G",
+      "language": "Tagalog",
+      "youtube": "https://youtu.be/hTJ5M3Rdlh4?si=YNKNi5tL0QuG9nH9",
+      "spotify": "",
+      "lyrics": "[Verse 1]\n                   G\nKasama natin ang Diyos\n           A\nDi ako mangangamba\n           Am7\nDi ako mababalisa\n                   C/D G  C/D\nKasama natin ang Diyos\n \n \n[Verse 2]\n                   G\nKasama natin ang Diyos\n           A\nDi ako malulungkot\n           Am7\nDi ako matatakot\n              C/D    G\nKasama natin ang Diyos\n \n \n[Chorus]\nAm               Cm7\nDumaan man ako sa ilog\n    G\nDi ako malulunod\n   A        A/C#    C/D\nDumaan man ako sa apoy\n    C      Bm7  E/G#\nDi ako masusunog\n \n \n[Verse 1]\n                   G\nKasama natin ang Diyos\n           A\nDi ako mangangamba\n           Am7\nDi ako mababalisa\n                   C/D G  C/D\nKasama natin ang Diyos\n \n \n[Verse 2]\n                   G\nKasama natin ang Diyos\n           A\nDi ako malulungkot\n           Am7\nDi ako matatakot\n              C/D    G\nKasama natin ang Diyos\n \n \n[Chorus]\nAm               Cm7\nDumaan man ako sa ilog\n    G\nDi ako malulunod\n   A        A/C#    C/D\nDumaan man ako sa apoy\n    C      Bm7  E/G#\nDi ako masusunog\n \n \n[Verse 1]\n                   G\nKasama natin ang Diyos\n           A\nDi ako mangangamba\n           Am7\nDi ako mababalisa\n                   C/D G\nKasama natin ang Diyos"
+    },
+    {
       "id": "s_1797081819467",
       "title": "todo bigay",
       "singer": "",
@@ -1642,5 +1652,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-12T13:23:41.291Z"
+  "updatedAt": "2026-12-12T13:26:27.561Z"
 }
